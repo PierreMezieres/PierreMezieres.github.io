@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Pierre Mézières">
+  <meta name="description" content="Rogue est un moteur 3D développé par Pierre Mézières pour prototyper des techniques de rendu en temps réel.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Rogue | Pierre Mézières</title>
+  <link rel="icon" type="image/png" href="../images/icon.png">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../stylesheet.css">
+  <link rel="alternate" hreflang="en" href="../rogue.html">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html#home">Pierre Mézières</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="index.html#publications">Publications</a>
+        <a href="#home" aria-current="page">Rogue</a>
+        <a href="index.html#career">Parcours</a>
+        <a href="index.html#portfolio">Projets</a>
+      </nav>
+      <div class="header-controls">
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Mode sombre</button>
+        <a class="language-link" href="../rogue.html" lang="en" hreflang="en" aria-label="English" title="English">EN</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="shell" tabindex="-1">
+    <section id="home" class="hero rogue-hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow"><a href="index.html#rogue">← Retour à l’accueil</a></p>
+        <h1 id="name">Rogue</h1>
+        <p class="affiliation" lang="en">Render Object Graphic Useless Engine</p>
+        <p class="intro">Un moteur 3D pour prototyper des techniques de rendu en temps réel. La dernière version publique date d’avant ma thèse.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://gitlab.com/PierreMezieres/RoguePublic">Code source <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="rogue-hero-image" href="../images/rogue.png">
+        <img src="../images/rogue.png" width="300" height="300" alt="Rendu en temps réel d’une figure métallique dans Rogue" decoding="async">
+      </a>
+    </section>
+
+    <section id="publications" class="page-section" aria-labelledby="research-title">
+      <div class="section-header">
+        <h2 id="research-title">Travaux de doctorat</h2>
+      </div>
+      <article class="publication">
+        <a class="publication-image" href="../images/thesis.png" aria-label="Agrandir l’illustration associée à « la thèse »">
+          <img src="../images/thesis.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>Harmoniques sphériques et éclairage global</h3>
+          <p class="authors">J’ai implémenté dans Rogue les méthodes issues de mes <a href="index.html#publications">travaux de doctorat</a>, notamment pour manipuler les harmoniques sphériques et les appliquer au rendu. Ma <a href="../Post/thesis_Pierre_Mezieres.pdf">thèse</a> détaille leur utilisation dans la simulation de l’éclairage.</p>
+          <p class="authors">Le moteur implémente aussi des méthodes d’éclairage global fondées sur des sources virtuelles et des techniques connexes, dont <a href="https://dl.acm.org/doi/pdf/10.1145/258734.258769">VPL</a>, <a href="https://www.cs.cornell.edu/~kb/publications/SIGAsia09VSL.pdf">VSL</a>, <a href="https://yusuketokuyoshi.com/papers/2015/Virtual%20Spherical%20Gaussian%20Lights%20for%20Real-time%20Glossy%20Indirect%20Illumination%20(PG2015).pdf">VSGL</a>, <a href="http://www.klayge.org/material/3_12/GI/rsm.pdf">RSM</a> et <a href="https://resources.mpi-inf.mpg.de/ImperfectShadowMaps/index.html">ISM</a>.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="page-section" aria-labelledby="features-title">
+      <div class="section-header">
+        <h2 id="features-title">Fonctionnalités du moteur</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-image" href="../images/MBR.png" aria-label="Agrandir l’illustration associée à « Projet de fin d’études · Moment Based Rendering »">
+            <img src="../images/MBR.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Projet de fin d’études · <a href="../site-co-master/index.html" lang="en">Moment Based Rendering</a></h3>
+            <p>Réimplémentation et comparaison de six méthodes de calcul des ombres et de la transparence en temps réel. <a href="../site-co-master/references/Reeves1987-RenderingAntialiasedShadowswithDepthMaps.pdf"> PCF </a>, <a href="../site-co-master/references/vsm_paper.pdf"> VSM </a> et <a href="../site-co-master/references/MomentShadowMapping.pdf"> MSM </a> pour les ombres, puis <a href="../site-co-master/references/Interactive%20Order-Independent%20Transparency.pdf"> OIT </a>, <a href="../site-co-master/references/Weighted%20Blended%20Order-Independent%20Transparency.pdf"> WBOIT </a> et <a href="../site-co-master/references/Muenstermann2018-MBOIT.pdf"> MBOIT </a> pour la transparence. <br> Projet de fin d’études réalisé avec Alban Odot, Baptiste Delos, Jean-Baptiste Sarazin et Mehdi Djemai. <br> <a href="https://gitlab.com/PierreMezieres/RoguePublic">Code disponible dans la dernière version publique de Rogue</a></p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/rendering.png" aria-label="Agrandir l’illustration associée à « Techniques de rendu »">
+            <img src="../images/rendering.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Techniques de rendu</h3>
+            <p>Implémentation de plusieurs techniques de rendu (SSAO, FXAA, HDR et bloom, entre autres).</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/rt2d.png" aria-label="Agrandir l’illustration associée à « Lancer de rayons 2D »">
+            <img src="../images/rt2d.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Lancer de rayons 2D</h3>
+            <p>Combinaison de lancer de rayons et de progression par pas le long des rayons en 2D.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/lightlab.png" aria-label="Agrandir l’illustration associée à « Laboratoire d’éclairage »">
+            <img src="../images/lightlab.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Laboratoire d’éclairage</h3>
+            <p>Module de test de méthodes de modification de l’éclairage, comme <a href="https://nmes.fr/research/local-light-alignment-for-multi-scale-shape-depiction" lang="en">Local Light Alignment for Multi-Scale Shape Depiction</a>.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/matlab.png" aria-label="Agrandir l’illustration associée à « Laboratoire de matériaux »">
+            <img src="../images/matlab.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Laboratoire de matériaux</h3>
+            <p>Implémentation de plusieurs modèles de matériaux à microfacettes pour les comparer à la volée.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/progue.png" aria-label="Agrandir l’illustration associée à « P.Rogue »">
+            <img src="../images/progue.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>P.Rogue</h3>
+            <p>Moteur physique fondé sur un système masse-ressort.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/lbs2.png" aria-label="Agrandir l’illustration associée à « Animation »">
+            <img src="../images/lbs2.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Animation</h3>
+            <p>Implémentation de LBS et DQS sur CPU et GPU.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/bspline.png" aria-label="Agrandir l’illustration associée à « B-spline »">
+            <img src="../images/bspline.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>B-spline</h3>
+            <p>Courbes et surfaces B-splines.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/subdivision2.png" aria-label="Agrandir l’illustration associée à « Subdivision et décimation de maillages »">
+            <img src="../images/subdivision2.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Subdivision et décimation de maillages</h3>
+            <p>Subdivision par des schémas de raffinement (Catmull–Clark).</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/marchingcubes.png" aria-label="Agrandir l’illustration associée à « Marching cubes »">
+            <img src="../images/marchingcubes.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Marching cubes</h3>
+            <p>Algorithme des cubes marchants appliqué à des métaballes.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="../images/comparisonC.png" aria-label="Agrandir l’illustration associée à « Module de comparaison »">
+            <img src="../images/comparisonC.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Module de comparaison</h3>
+            <p>Comparaison d’images à la volée à l’aide de différentes métriques.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <a class="brand" href="#home">Retour en haut ↑</a>
+  </footer>
+</body>
+</html>
