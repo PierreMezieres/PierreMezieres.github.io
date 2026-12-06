@@ -1,250 +1,177 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Pierre Mézières</title>
-  
-  <meta name="author" content="Pierre Mézières">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <meta name="author" content="Pierre Mézières">
+  <meta name="description" content="Rogue is a 3D engine developed by Pierre Mézières to prototype real-time rendering techniques.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Rogue | Pierre Mézières</title>
   <link rel="icon" type="image/png" href="images/icon.png">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="alternate" hreflang="fr" href="fr/rogue.html">
 </head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html#home">Pierre Mézières</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#publications">Publications</a>
+        <a href="#home" aria-current="page">Rogue</a>
+        <a href="index.html#career">Career</a>
+        <a href="index.html#portfolio">Portfolio</a>
+      </nav>
+      <div class="header-controls">
+        <button class="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
+        <a class="language-link" href="fr/rogue.html" lang="fr" hreflang="fr" aria-label="Français" title="Français">FR</a>
+      </div>
+    </div>
+  </header>
 
-<body>  
-       <p style="position:relative;">
-    <a id="home" style="position:absolute; top:-50px;"></a></p>
- <div class="topnav" style="width:100%;max-width:800px;text-align:center">
-  <a class="active" href="index.html" style="width:100%;max-width:800px;text-align:center">Return home page</a>
-</div> 
-  <table  style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:0px;"><tbody>
-    <div class="customspace"></div>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Rogue</name>
-              </p>
-              <p>
+  <main id="main-content" class="shell" tabindex="-1">
+    <section id="home" class="hero rogue-hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow"><a href="index.html#rogue">← Back to homepage</a></p>
+        <h1 id="name">Rogue</h1>
+        <p class="affiliation">Render Object Graphic Useless Engine</p>
+        <p class="intro">A 3D engine for prototyping real-time rendering techniques. The last public release predates my PhD.</p>
+        <div class="actions">
+          <a class="button button-primary" href="https://gitlab.com/PierreMezieres/RoguePublic">Source code <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <a class="rogue-hero-image" href="images/rogue.png">
+        <img src="images/rogue.png" width="300" height="300" alt="Real-time rendering of a metallic figure in Rogue" decoding="async">
+      </a>
+    </section>
 
-              <p style="text-align:center;font-size:110%;">
-         (<b>R</b>ender <b>O</b>bject <b>G</b>raphic <b>U</b>seless <b>E</b>ngine)
-              </p>
-              <p>
-                3D engine oriented for fast real-time rendering prototyping. The last public version made was released before I started my PhD thesis.
-              </p>
+    <section id="publications" class="page-section" aria-labelledby="research-title">
+      <div class="section-header">
+        <h2 id="research-title">PhD research</h2>
+      </div>
+      <article class="publication">
+        <a class="publication-image" href="images/thesis.png" aria-label="Enlarge the thesis illustration">
+          <img src="images/thesis.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+        </a>
+        <div>
+          <h3>Spherical harmonics and global illumination</h3>
+          <p class="authors">I implemented my <a href="index.html#publications">PhD research</a> in Rogue, including methods for manipulating spherical harmonics and using them for rendering. My <a href="Post/thesis_Pierre_Mezieres.pdf">thesis</a> details their use in lighting simulation.</p>
+          <p class="authors">The engine also implements virtual-light methods and related techniques for global illumination, including <a href="https://dl.acm.org/doi/pdf/10.1145/258734.258769">VPL</a>, <a href="https://www.cs.cornell.edu/~kb/publications/SIGAsia09VSL.pdf">VSL</a>, <a href="https://yusuketokuyoshi.com/papers/2015/Virtual%20Spherical%20Gaussian%20Lights%20for%20Real-time%20Glossy%20Indirect%20Illumination%20(PG2015).pdf">VSGL</a>, <a href="http://www.klayge.org/material/3_12/GI/rsm.pdf">RSM</a> and <a href="https://resources.mpi-inf.mpg.de/ImperfectShadowMaps/index.html">ISM</a>.</p>
+        </div>
+      </article>
+    </section>
 
-              <p style="text-align:center">
-                <a href="https://gitlab.com/PierreMezieres/RoguePublic"><img src="images/logoGitlab.png" width="35" alt="Gitlab"/></a>
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/rogue.png"><img style="width:100%;max-width:100%" alt="profile photo" src="images/rogue.png" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        </tbody></table>
+    <section class="page-section" aria-labelledby="features-title">
+      <div class="section-header">
+        <h2 id="features-title">Engine features</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <a class="project-image" href="images/MBR.png" aria-label="Enlarge illustration for Graduation project: Moment Based Rendering">
+            <img src="images/MBR.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Graduation project: <a href="site-co-master/index.html">Moment Based Rendering</a></h3>
+            <p>Re-implementation and comparison of six methods to compute shadows and transparency in real-time: <a href="site-co-master/references/Reeves1987-RenderingAntialiasedShadowswithDepthMaps.pdf"> PCF </a>, <a href="site-co-master/references/vsm_paper.pdf"> VSM </a> and <a href="site-co-master/references/MomentShadowMapping.pdf"> MSM </a> for shadows and <a href="site-co-master/references/Interactive%20Order-Independent%20Transparency.pdf"> OIT </a>, <a href="site-co-master/references/Weighted%20Blended%20Order-Independent%20Transparency.pdf"> WBOIT </a> and <a href="site-co-master/references/Muenstermann2018-MBOIT.pdf"> MBOIT </a> for transparency. <br> Graduation project realized with Alban Odot, Baptiste Delos, Jean-Baptiste Sarazin and Mehdi Djemai. <br> <a href="https://gitlab.com/PierreMezieres/RoguePublic">Code available on last Rogue public version</a></p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/rendering.png" aria-label="Enlarge illustration for Rendering features">
+            <img src="images/rendering.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Rendering features</h3>
+            <p>Implementations of various rendering methods: SSAO, FXAA, HDR, BLOOM ...</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/rt2d.png" aria-label="Enlarge illustration for Ray tracer 2D">
+            <img src="images/rt2d.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Ray tracer 2D</h3>
+            <p>Combination of ray tracing and ray marching in 2D</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/lightlab.png" aria-label="Enlarge illustration for Light lab">
+            <img src="images/lightlab.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Light lab</h3>
+            <p>Module for testing light modification methods such as <a href="https://nmes.fr/research/local-light-alignment-for-multi-scale-shape-depiction">Local Light Alignment for Multi-Scale Shape Depiction</a>.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/matlab.png" aria-label="Enlarge illustration for Material lab">
+            <img src="images/matlab.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Material lab</h3>
+            <p>Implementation of various microfacet material models for on-the-fly comparison.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/progue.png" aria-label="Enlarge illustration for P.Rogue">
+            <img src="images/progue.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>P.Rogue</h3>
+            <p>Physical engine based on mass-spring system.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/lbs2.png" aria-label="Enlarge illustration for Animation">
+            <img src="images/lbs2.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Animation</h3>
+            <p>LBS and DQS implemented on CPU and GPU.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/bspline.png" aria-label="Enlarge illustration for B-spline">
+            <img src="images/bspline.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>B-spline</h3>
+            <p>B-spline and B-spline surface</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/subdivision2.png" aria-label="Enlarge illustration for Mesh subdivision and decimation">
+            <img src="images/subdivision2.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Mesh subdivision and decimation</h3>
+            <p>Subdivision with refinement schemes (Catmull-Clark).</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/marchingcubes.png" aria-label="Enlarge illustration for Marching cubes">
+            <img src="images/marchingcubes.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Marching cubes</h3>
+            <p>Marching cubes with metaballs.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <a class="project-image" href="images/comparisonC.png" aria-label="Enlarge illustration for Comparison module">
+            <img src="images/comparisonC.png" width="300" height="300" alt="" loading="lazy" decoding="async">
+          </a>
+          <div class="project-copy">
+            <h3>Comparison module</h3>
+            <p>On-the-fly comparison of images with different metrics.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
 
-       <p style="position:relative;">
-    <a id="publications" style="position:absolute; top:-50px;"></a></p>
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>PhD Thesis</heading>
-            </td>
-          </tr>
-        </tbody></table>
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/thesis.png"><img src='images/thesis.png' style="max-width:11em;width:100%;" alt="thesisPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-        <br>
-              My PhD thesis work is implemented in Rogue, see my <a href="index.html#publications">publications</a> for more details. 
-              <br> Thus various manipulation and rendering methods with spherical harmonics (SH) are implemented in it. See my <a href="Post/thesis_Pierre_Mezieres.pdf">PhD thesis</a> for more details on SH lighting simulation.
-              <br> Also, part of my thesis focuses on global lighting based on virtual sources, so several methods of this type are implemented in Rogue: <a href="https://dl.acm.org/doi/pdf/10.1145/258734.258769">VPL</a>, <a href="https://www.cs.cornell.edu/~kb/publications/SIGAsia09VSL.pdf">VSL</a>, <a href="https://yusuketokuyoshi.com/papers/2015/Virtual%20Spherical%20Gaussian%20Lights%20for%20Real-time%20Glossy%20Indirect%20Illumination%20(PG2015).pdf">VSGL</a>, <a href="http://www.klayge.org/material/3_12/GI/rsm.pdf">RSM</a> and <a href="https://resources.mpi-inf.mpg.de/ImperfectShadowMaps/index.html">ISM</a>. 
-              <br>       
-            </td>
-          </tr>  
-        </tbody></table>
-
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Other features / implementations</heading>
-            </td>
-          </tr>
-        </tbody></table>
-
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/MBR.png"><img src='images/MBR.png' style="max-width:11em;width:100%;" alt="MBR"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle> Graduation project: <a href="site-co-master/index.html">Moment Based Rendering</a></papertitle>
-          <br> Re-implementation and comparison of six methods to compute shadows and transparency in real-time:
-
-    <a href="site-co-master/references/Reeves1987-RenderingAntialiasedShadowswithDepthMaps.pdf"> PCF </a>,
-    <a href="site-co-master/references/vsm_paper.pdf"> VSM </a> and
-    <a href="site-co-master/references/MomentShadowMapping.pdf"> MSM </a>
-    for shadows;
-    <a href="site-co-master/references/Interactive%20Order-Independent%20Transparency.pdf"> OIT </a>,
-    <a href="site-co-master/references/Weighted%20Blended%20Order-Independent%20Transparency.pdf"> WBOIT </a> and
-    <a href="site-co-master/references/Muenstermann2018-MBOIT.pdf"> MBOIT </a>
-    for transparency.
-
-     <br> Graduation project realized with Alban Odot, Baptiste Delos, Jean-Baptiste Sarazin and Mehdi Djemai.
-        <br> <a href="https://gitlab.com/PierreMezieres/RoguePublic">Code available on last Rogue public version</a>
-            </td>
-        </tbody></table>
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/rendering.png"><img src='images/rendering.png' style="max-width:11em;width:100%;" alt="renderingPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Rendering features</papertitle>
-        <br>
-              <br> Implementations of various rendering methods: SSAO, FXAA, HDR, BLOOM ...
-            </td>
-          </tr>  
-        </tbody></table>
-        
-        
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/rt2d.png"><img src='images/rt2d.png' style="max-width:11em;width:100%;" alt="RT2DPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Ray tracer 2D</papertitle>
-        <br>
-              <br> Combination of ray tracing and ray marching in 2D
-            </td>
-          </tr>  
-        </tbody></table>
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/lightlab.png"><img src='images/lightlab.png' style="max-width:11em;width:100%;" alt="lightlabPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Light lab</papertitle>
-        <br>
-              <br>  Module for testing light modification methods such as <a href="https://nmes.fr/research/local-light-alignment-for-multi-scale-shape-depiction">Local Light Alignment for Multi-Scale Shape Depiction</a>. 
-            </td>
-          </tr>  
-        </tbody></table>
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/matlab.png"><img src='images/matlab.png' style="max-width:11em;width:100%;" alt="matlabPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Material lab</papertitle>
-        <br>
-              <br> Implementation of various microfacet material models for on-the-fly comparison.    
-            </td>
-          </tr>  
-        </tbody></table>
-
-        
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/progue.png"><img src='images/progue.png' style="max-width:11em;width:100%;" alt="proguePNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>P.Rogue</papertitle>
-        <br>
-              <br> Physical engine based on mass-spring system.
-            </td>
-          </tr>  
-        </tbody></table>
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/lbs2.png"><img src='images/lbs2.png' style="max-width:11em;width:100%;" alt="lbsPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Animation</papertitle>
-        <br>
-              <br>  LBS and DQS implemented on CPU and GPU. 
-            </td>
-          </tr>  
-        </tbody></table>
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/bspline.png"><img src='images/bspline.png' style="max-width:11em;width:100%;" alt="bsplinePNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>B-spline</papertitle>
-        <br>
-              <br>  B-spline and B-spline surface  
-            </td>
-          </tr>  
-        </tbody></table>
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/subdivision2.png"><img src='images/subdivision2.png' style="max-width:11em;width:100%;" alt="subdivisionPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Mesh subdivison and decimation</papertitle>
-        <br>
-              <br>  Subdivision with refinement schemes (Catmull-Clark).
-            </td>
-          </tr>  
-        </tbody></table>
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/marchingcubes.png"><img src='images/marchingcubes.png' style="max-width:11em;width:100%;" alt="marchingcubesPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Marching cubes</papertitle>
-        <br>
-              <br> Marching cubes with metaballs.
-            </td>
-          </tr>  
-        </tbody></table>
-
-
-
-          <table style="width:100%;min-width:300px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto"><tbody>
-          <tr onmouseout="hypernerf_stop()" onmouseover="hypernerf_start()">
-            <td style="padding:5px;width:25%;vertical-align:middle;text-align: center;">
-                <a href="images/comparisonC.png"><img src='images/comparisonC.png' style="max-width:11em;width:100%;" alt="comparisonPNG"></a>
-            </td>
-            <td style="padding:10px;width:75%;vertical-align:middle">
-                <papertitle>Comparison module</papertitle>
-        <br>
-              <br> On-the-fly comparison of images with different metrics.   
-            </td>
-          </tr>  
-        </tbody></table>
-
-      </td>
-    </tr>
-  </table>
+  <footer class="shell site-footer">
+    <a class="brand" href="#home">Back to top ↑</a>
+  </footer>
 </body>
-
 </html>
